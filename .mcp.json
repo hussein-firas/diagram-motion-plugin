@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "diagram-motion": {
+      "command": "diagram-motion-mcp"
+    }
+  }
+}
